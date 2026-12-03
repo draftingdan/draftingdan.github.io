@@ -1,0 +1,10 @@
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>© {{ site.time | date: '%Y' }} DraftingDan, LLC · {{ site.author }}</p>
+        <p>
+            <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+            {% if site.linkedin_url != "" %} · <a href="{{ site.linkedin_url }}">LinkedIn</a>{% endif %}
+            · <a href="{{ '/blog/feed.xml' | relative_url }}">RSS</a>
+        </p>
+    </div>
+</footer>

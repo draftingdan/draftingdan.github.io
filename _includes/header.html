@@ -1,0 +1,15 @@
+<header class="site-header">
+    <nav class="container nav">
+        <a href="{{ '/' | relative_url }}" class="logo">
+            <img src="{{ '/ddlogo-bw.png' | relative_url }}" alt="" width="28" height="28">
+            Drafting<span>Dan</span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">☰</button>
+        <div class="nav-links" id="nav-links">
+            <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Services</a>
+            <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+            <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Field Notes</a>
+            <a href="{{ site.booking_url }}" class="btn btn-primary">Book a conversation</a>
+        </div>
+    </nav>
+</header>

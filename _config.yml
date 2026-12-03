@@ -1,0 +1,38 @@
+# DraftingDan site configuration (built by GitHub Pages / Jekyll)
+title: DraftingDan
+tagline: Independent technology advice. On your side of the table.
+description: >-
+  Vendor-independent enterprise technology assessments and modernization
+  roadmaps for established businesses facing difficult systems and
+  investment decisions.
+url: https://draftingdan.com
+author: Daniel J. Allen
+email: daniel@draftingdan.com
+booking_url: https://calendar.google.com/appointments/schedules/AcZssZ3NqUyOLmf6VDTo3EBl6ddM6pg0UnDAr9FiMxoVA7ziVN97cQefpxyB8LqddDnmVu-2lbLingWD
+linkedin_url: https://www.linkedin.com/in/danielallendraftingdan/
+logo: /ddlogo-bw.png
+
+# Blog: posts live in _posts/YYYY-MM-DD-title.md
+permalink: /blog/:title/
+excerpt_separator: <!--more-->
+
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-redirect-from
+
+feed:
+  path: blog/feed.xml
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+# _archive/ (old pages) is never published because it starts with "_".
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

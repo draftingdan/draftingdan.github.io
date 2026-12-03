@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>
+            DraftingDan | Operations Systems for Construction & Engineering
+            Firms
+        </title>
+        <meta
+            name="description"
+            content="Stop running projects on spreadsheets and founder's brain. Two-week diagnostic: identify what's broken in your operations, get a clear roadmap to fix it. For mid-market construction and engineering firms."
+        />
+        <style>
+            <link rel="stylesheet" href="style.css" / > :root {
+                --primary: #1a472a;
+                --accent: #d97706;
+                --light-bg: #f5f3f0;
+                --dark-text: #0f172a;
+                --gray: #64748b;
+                --border: #e2e8f0;
+            }
+
+            html {
+                scroll-behavior: smooth;
+            }
+
+            body {
+                font-family:
+                    "Sohne",
+                    -apple-system,
+                    BlinkMacSystemFont,
+                    "Segoe UI",
+                    sans-serif;
+                line-height: 1.6;
+                color: var(--dark-text);
+                background: #fff;
+            }
+
+            /* HEADER */
+            header {
+                position: sticky;
+                top: 0;
+                z-index: 1000;
+                background: rgba(255, 255, 255, 0.95);
+                backdrop-filter: blur(10px);
+                border-bottom: 1px solid var(--border);
+                padding: 1rem 2rem;
+            }
+
+            .header-container {
+                max-width: 1200px;
+                margin: 0 auto;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .logo {
+                font-weight: 700;
+                font-size: 1.5rem;
+                color: var(--primary);
+                text-decoration: none;
+            }
+
+            nav a {
+                color: var(--gray);
+                text-decoration: none;
+                margin-left: 2rem;
+                font-size: 0.95rem;
+                transition: color 0.3s;
+            }
+
+            nav a:hover {
+                color: var(--accent);
+            }
+
+            .cta-button {
+                background: var(--primary);
+                color: white;
+                padding: 0.7rem 1.5rem;
+                border-radius: 6px;
+                text-decoration: none;
+                font-size: 0.95rem;
+                font-weight: 600;
+                transition: all 0.3s;
+                cursor: pointer;
+                border: none;
+            }
+
+            .cta-button:hover {
+                background: var(--accent);
+                transform: translateY(-2px);
+            }
+
+            /* HERO */
+            .hero {
+                max-width: 1200px;
+                margin: 0 auto;
+                padding: 5rem 2rem;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: clamp(2.5rem, 8vw, 4rem);
+                line-height: 1.2;
+                margin-bottom: 1.5rem;
+                color: var(--primary);
+            }
+
+            .hero h1 .highlight {
+                color: var(--accent);
+            }
+
+            .hero-subtitle {
+                font-size: 1.2rem;
+                color: var(--gray);
+                max-width: 600px;
+                margin: 0 auto 2rem;
+                line-height: 1.7;
+            }
+
+            .hero-cta {
+                display: flex;
+                gap: 1rem;
+                justify-content: center;
+                flex-wrap: wrap;
+                margin-bottom: 3rem;
+            }
+
+            .btn-primary {
+                background: var(--primary);
+                color: white;
+                padding: 1rem 2rem;
+                border-radius: 8px;
+                text-decoration: none;
+                font-weight: 600;
+                font-size: 1rem;
+                transition: all 0.3s;
+                border: 2px solid var(--primary);
+            }
+
+            .btn-primary:hover {
+                background: var(--accent);
+                border-color: var(--accent);
+            }
+
+            .btn-secondary {
+                background: transparent;
+                color: var(--primary);
+                padding: 1rem 2rem;
+                border-radius: 8px;
+                text-decoration: none;
+                font-weight: 600;
+                font-size: 1rem;
+                border: 2px solid var(--primary);
+                transition: all 0.3s;
+            }
+
+            .btn-secondary:hover {
+                background: var(--primary);
+                color: white;
+            }
+
+            /* PAIN POINTS SECTION */
+            .pain-points {
+                background: var(--light-bg);
+                padding: 4rem 2rem;
+                margin: 3rem 0;
+            }
+
+            .pain-points-container {
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+
+            .section-title {
+                font-size: 2rem;
+                margin-bottom: 3rem;
+                text-align: center;
+                color: var(--primary);
+            }
+
+            .pain-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 2rem;
+            }
+
+            .pain-card {
+                background: white;
+                padding: 2rem;
+                border-radius: 8px;
+                border-left: 4px solid var(--accent);
+                transition: all 0.3s;
+            }
+
+            .pain-card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+            }
+
+            .pain-card h3 {
+                font-size: 1.2rem;
+                margin-bottom: 0.8rem;
+                color: var(--primary);
+            }
+
+            .pain-card p {
+                color: var(--gray);
+                line-height: 1.7;
+            }
+
+            /* THE OFFER */
+            .offer {
+                max-width: 1200px;
+                margin: 0 auto;
+                padding: 4rem 2rem;
+            }
+
+            .offer-container {
+                background: linear-gradient(
+                    135deg,
+                    var(--primary) 0%,
+                    #0f3a1f 100%
+                );
+                color: white;
+                padding: 4rem;
+                border-radius: 12px;
+                text-align: center;
+            }
+
+            .offer-container h2 {
+                font-size: 2rem;
+                margin-bottom: 1.5rem;
+            }
+
+            .offer-description {
+                font-size: 1.1rem;
+                max-width: 700px;
+                margin: 0 auto 2rem;
+                line-height: 1.8;
+                opacity: 0.95;
+            }
+
+            .offer-details {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 2rem;
+                margin: 3rem 0;
+                max-width: 800px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .offer-detail {
+                background: rgba(255, 255, 255, 0.1);
+                padding: 1.5rem;
+                border-radius: 8px;
+                backdrop-filter: blur(10px);
+            }
+
+            .offer-detail strong {
+                display: block;
+                font-size: 1.5rem;
+                margin-bottom: 0.5rem;
+                color: var(--accent);
+            }
+
+            .offer-detail p {
+                font-size: 0.95rem;
+                opacity: 0.9;
+            }
+
+            .offer-cta {
+                margin-top: 2rem;
+                display: inline-block;
+            }
+
+            .btn-light {
+                background: white;
+                color: var(--primary);
+                padding: 1rem 2.5rem;
+                border-radius: 8px;
+                text-decoration: none;
+                font-weight: 700;
+                font-size: 1rem;
+                transition: all 0.3s;
+                border: none;
+                cursor: pointer;
+            }
+
+            .btn-light:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            }
+
+            /* BACKGROUND & CREDIBILITY */
+            .background {
+                max-width: 1200px;
+                margin: 0 auto;
+                padding: 4rem 2rem;
+            }
+
+            .background-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 4rem;
+                align-items: center;
+            }
+
+            .background-text h2 {
+                font-size: 1.8rem;
+                margin-bottom: 1.5rem;
+                color: var(--primary);
+            }
+
+            .background-text p {
+                color: var(--gray);
+                line-height: 1.8;
+                margin-bottom: 1rem;
+            }
+
+            .credentials {
+                list-style: none;
+                margin-top: 2rem;
+            }
+
+            .credentials li {
+                padding: 0.7rem 0;
+                color: var(--gray);
+                display: flex;
+                align-items: center;
+            }
+
+            .credentials li:before {
+                content: "✓";
+                color: var(--accent);
+                font-weight: bold;
+                margin-right: 1rem;
+                font-size: 1.2rem;
+            }
+
+            .background-stats {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 2rem;
+            }
+
+            .stat {
+                text-align: center;
+                padding: 2rem;
+                background: var(--light-bg);
+                border-radius: 8px;
+            }
+
+            .stat-number {
+                font-size: 2.5rem;
+                font-weight: 700;
+                color: var(--accent);
+                margin-bottom: 0.5rem;
+            }
+
+            .stat-label {
+                color: var(--gray);
+                font-size: 0.95rem;
+            }
+
+            /* HOW IT WORKS */
+            .how-it-works {
+                background: var(--light-bg);
+                padding: 4rem 2rem;
+                margin: 3rem 0;
+            }
+
+            .how-it-works-container {
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+
+            .timeline {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 2rem;
+            }
+
+            .timeline-item {
+                position: relative;
+                padding-left: 2rem;
+            }
+
+            .timeline-item:before {
+                content: "";
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 12px;
+                height: 12px;
+                background: var(--accent);
+                border-radius: 50%;
+                border: 3px solid white;
+                box-shadow: 0 0 0 2px var(--accent);
+            }
+
+            .timeline-item h3 {
+                color: var(--primary);
+                margin-bottom: 0.8rem;
+                font-size: 1.1rem;
+            }
+
+            .timeline-item p {
+                color: var(--gray);
+                font-size: 0.95rem;
+                line-height: 1.7;
+            }
+
+            /* FOOTER CTA */
+            .final-cta {
+                max-width: 1200px;
+                margin: 4rem auto 0;
+                padding: 3rem 2rem;
+                text-align: center;
+                border-top: 2px solid var(--border);
+            }
+
+            .final-cta h2 {
+                font-size: 1.8rem;
+                margin-bottom: 1rem;
+                color: var(--primary);
+            }
+
+            .final-cta p {
+                color: var(--gray);
+                margin-bottom: 2rem;
+                font-size: 1.1rem;
+            }
+
+            /* FOOTER */
+            footer {
+                background: var(--primary);
+                color: white;
+                padding: 2rem;
+                text-align: center;
+                margin-top: 4rem;
+            }
+
+            footer a {
+                color: var(--accent);
+                text-decoration: none;
+            }
+
+            footer a:hover {
+                text-decoration: underline;
+            }
+
+            /* RESPONSIVE */
+            @media (max-width: 768px) {
+                .header-container {
+                    flex-direction: column;
+                    gap: 1rem;
+                }
+
+                nav {
+                    display: none;
+                }
+
+                .background-grid {
+                    grid-template-columns: 1fr;
+                }
+
+                .hero {
+                    padding: 3rem 1rem;
+                }
+
+                .offer-container {
+                    padding: 2rem;
+                }
+            }
+
+            /* ANIMATIONS */
+            @keyframes fadeInUp {
+                from {
+                    opacity: 0;
+                    transform: translateY(20px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+            .hero,
+            .pain-card,
+            .offer-container,
+            .background,
+            .timeline-item {
+                animation: fadeInUp 0.6s ease-out forwards;
+            }
+
+            .pain-card:nth-child(2) {
+                animation-delay: 0.1s;
+            }
+
+            .pain-card:nth-child(3) {
+                animation-delay: 0.2s;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- HEADER -->
+        <header>
+            <div class="header-container">
+                <a href="#" class="logo">DraftingDan</a>
+                <nav>
+                    <a href="#problem">The Problem</a>
+                    <a href="#offer">The Solution</a>
+                    <a href="#how">How It Works</a>
+                </nav>
+                <a href="#contact" class="cta-button">Schedule a Call</a>
+            </div>
+        </header>
+
+        <!-- HERO -->
+        <section class="hero">
+            <h1>
+                Your Construction Firm Runs on
+                <span class="highlight">Spreadsheets & Your Brain.</span
+                ><br />It Doesn't Have To.
+            </h1>
+            <p class="hero-subtitle">
+                You've outgrown the founder's mental model. Projects slip
+                through the cracks. Costs surprise you. Clients don't know
+                what's happening. Two weeks. One clear diagnostic. A roadmap
+                that works.
+            </p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn-primary"
+                    >Schedule a 2-Week Diagnostic ($10K)</a
+                >
+                <a href="#how" class="btn-secondary">See How It Works</a>
+            </div>
+        </section>
+
+        <!-- PAIN POINTS -->
+        <section class="pain-points" id="problem">
+            <div class="pain-points-container">
+                <h2 class="section-title">The Operational Chaos</h2>
+                <div class="pain-grid">
+                    <div class="pain-card">
+                        <h3>📋 Projects Slip</h3>
+                        <p>
+                            Schedules live in spreadsheets, email chains, and
+                            people's heads. No one knows if you're actually on
+                            track until something breaks.
+                        </p>
+                    </div>
+                    <div class="pain-card">
+                        <h3>💰 Costs Spiral</h3>
+                        <p>
+                            Real project costs are a mystery until billing. You
+                            can't see where money is actually going or where
+                            you're bleeding it.
+                        </p>
+                    </div>
+                    <div class="pain-card">
+                        <h3>📞 Communication Breaks</h3>
+                        <p>
+                            Clients and vendors are in the dark. Status updates
+                            are manual. Problems surface too late. Everyone's
+                            frustrated.
+                        </p>
+                    </div>
+                    <div class="pain-card">
+                        <h3>👥 People Are Exhausted</h3>
+                        <p>
+                            Your best people spend half their time in
+                            spreadsheets instead of doing actual work. No one's
+                            happy.
+                        </p>
+                    </div>
+                    <div class="pain-card">
+                        <h3>📊 No Real Visibility</h3>
+                        <p>
+                            You can't answer basic questions: Which projects are
+                            profitable? Where do we have capacity? Are we on
+                            track?
+                        </p>
+                    </div>
+                    <div class="pain-card">
+                        <h3>🚫 Growth is Blocked</h3>
+                        <p>
+                            You can't scale because systems don't exist. You
+                            can't bring on new projects without adding manual
+                            overhead.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- THE OFFER -->
+        <section class="offer" id="offer">
+            <div class="offer-container">
+                <h2>The 2-Week Diagnostic</h2>
+                <p class="offer-description">
+                    I spend two weeks embedded in your operations. I audit how
+                    work actually flows, where the friction lives, what data you
+                    need but don't have, and which systems would solve it.
+                </p>
+
+                <div class="offer-details">
+                    <div class="offer-detail">
+                        <strong>$10K</strong>
+                        <p>Fixed price, no surprises</p>
+                    </div>
+                    <div class="offer-detail">
+                        <strong>2 Weeks</strong>
+                        <p>Deep dive into your ops</p>
+                    </div>
+                    <div class="offer-detail">
+                        <strong>Clear Roadmap</strong>
+                        <p>You know exactly what to fix</p>
+                    </div>
+                </div>
+
+                <p class="offer-description" style="margin-top: 2rem">
+                    You get a written diagnostic: what's broken, what's
+                    load-bearing, which tools/systems would solve it, and a
+                    phased implementation plan you can execute.
+                </p>
+
+                <div class="offer-cta">
+                    <a href="#contact" class="btn-light"
+                        >Let's Talk About Your Situation</a
+                    >
+                </div>
+            </div>
+        </section>
+
+        <!-- BACKGROUND & CREDIBILITY -->
+        <section class="background" id="background">
+            <div class="background-grid">
+                <div class="background-text">
+                    <h2>25 Years in Construction & Engineering Tech</h2>
+                    <p>
+                        I didn't start in software. I started in civil
+                        engineering and land surveying. I was the staff engineer
+                        doing materials testing on job sites. I was the
+                        coordinator managing projects across five states.
+                    </p>
+                    <p>
+                        I know what it's like when a concrete pour goes
+                        sideways. I know how projects really work. Then I spent
+                        15 years building software systems that solve these
+                        exact problems.
+                    </p>
+                    <p>
+                        <strong>Right now:</strong> I'm helping an EdTech
+                        company fix their engineering culture, optimize their
+                        AWS costs, and replace manual processes with real
+                        systems. Their CEO went from riding the tech team daily
+                        to actually being able to focus on selling.
+                    </p>
+                    <ul class="credentials">
+                        <li>BS Software Engineering</li>
+                        <li>MBA - IT Management</li>
+                        <li>
+                            MS Software Engineering - AI Focus (in progress)
+                        </li>
+                        <li>ICC Certified Construction Materials Tester</li>
+                        <li>15 years enterprise software architecture</li>
+                    </ul>
+                </div>
+                <div class="background-stats">
+                    <div class="stat">
+                        <div class="stat-number">25+</div>
+                        <div class="stat-label">
+                            Years bridging civil engineering & software
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Companies modernized</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">$500K–$2M</div>
+                        <div class="stat-label">
+                            Typical modernization cost avoided through planning
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">3–6 months</div>
+                        <div class="stat-label">
+                            Typical implementation timeline
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="how-it-works" id="how">
+            <div class="how-it-works-container">
+                <h2 class="section-title">The Diagnostic Process</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h3>Week 1: Audit & Interviews</h3>
+                        <p>
+                            I sit with your people. Project managers,
+                            operations, finance, field teams. I watch how work
+                            flows. I map the pain points and the data gaps.
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>Week 2: Analysis & Recommendations</h3>
+                        <p>
+                            I build a clear picture of what's actually broken,
+                            what tools would fix it, and what it would take to
+                            implement. No bloat. Just the essentials.
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>Deliverable: The Roadmap</h3>
+                        <p>
+                            A written diagnostic with findings, recommendations,
+                            implementation phases, and rough timelines. You know
+                            exactly what to do and why.
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>Optional: I Can Help Implement</h3>
+                        <p>
+                            Want me to oversee execution? Help integrate the new
+                            system? Set up the team to run it long-term? We can
+                            talk about that.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="final-cta" id="contact">
+            <h2>Ready to Fix Your Operations?</h2>
+            <p>
+                Let's schedule a 30-minute call to see if a diagnostic makes
+                sense for your situation.
+            </p>
+            <a
+                href="https://calendar.google.com/appointments/schedules/AcZssZ3NqUyOLmf6VDTo3EBl6ddM6pg0UnDAr9FiMxoVA7ziVN97cQefpxyB8LqddDnmVu-2lbLingWD"
+                class="btn-primary"
+                >Schedule a 30-Minute Call</a
+            >
+            <p style="margin-top: 2rem; font-size: 0.95rem; color: var(--gray)">
+                Or call directly: <a href="tel:5413750326">(541) 375-0326</a>
+            </p>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>&copy; 2025 DraftingDan, LLC · Daniel J. Allen</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem">
+                <a href="mailto:daniel@draftingdan.com"
+                    >daniel@draftingdan.com</a
+                >
+                · <a href="tel:2144301240">(214) 430-1240</a>
+            </p>
+            <p style="margin-top: 1rem; font-size: 0.85rem; opacity: 0.8">
+                Operations Systems for Construction & Engineering Firms · Fort
+                Worth, TX · Remote Engagements Welcome
+            </p>
+        </footer>
+        <script src="scripts.js"></script>
+    </body>
+</html>
