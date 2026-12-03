@@ -1,5 +1,6 @@
 ---
 title: "Technical Debt: A 2,000-Year-Old Horse's Backside"
+date: 2026-12-02 00:01:00 -0600
 description: "The Space Shuttle's boosters were sized by two Roman horses. Your oldest system has the same kind of ruts, and none of them were mistakes."
 series: "Field Notes #1 · The Parables"
 # linkedin_url: "https://www.linkedin.com/posts/..."   # add the original March 2026 post URL to show the "Originally a LinkedIn post" link

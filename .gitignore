@@ -4,3 +4,7 @@ _site/
 .bundle/
 vendor/
 Gemfile.lock
+
+# Unfinished post outlines: kept local only
+_drafts/*
+!_drafts/example-post.md
