@@ -1,32 +1,30 @@
 ---
 title: "Technical Debt: A 2,000-Year-Old Horse's Backside"
 date: 2026-12-02 00:01:00 -0600
-description: "The Space Shuttle's boosters were sized by two Roman horses. Your oldest system has the same kind of ruts, and none of them were mistakes."
+description: "Roman horses didn't really size the Space Shuttle. But the pattern behind the folklore is real, and it's sitting in your oldest system."
 series: "Field Notes #1 · The Parables"
 # linkedin_url: "https://www.linkedin.com/posts/..."   # add the original March 2026 post URL to show the "Originally a LinkedIn post" link
 ---
 
-The Space Shuttle was the most complex machine ever built. Two million parts, the first reusable spacecraft, a flying brick that landed like an airplane.
-
-And the diameter of its solid rocket boosters was decided by a horse.
+There's an old story that two Roman horses had a say in how NASA built the Space Shuttle. Good story. Bad history. But if you've ever kept a database field because nobody knows what breaks when you remove it, you know why the story sticks.
 
 <!--more-->
 
-Here's the chain. The boosters were built in Utah and had to travel by train to Florida, which meant fitting through railway tunnels. American railway tunnels fit American trains, which run on the standard gauge: four feet, eight and a half inches between the rails.
+Here's how it goes. The Shuttle's solid rocket boosters were built in Utah and shipped by train to Florida, so they had to fit through railway tunnels. American trains run on the standard gauge: four feet, eight and a half inches between the rails.
 
-Why that number? Because the first American railroads were laid by English engineers, who used the gauge they'd always used. The English had it from the tramways that came before the railways — wooden rails for mine carts. And the tramways were built with the same jigs and tools as the wagon builders, because why build new tools?
+Why that number? Because, the story says, English engineers laid the first American railroads using the gauge they'd always used. They got it from the tramways that came before the railways, which were built with the same jigs and tools as the old wagons. The wagons had that wheel spacing to fit the ruts worn into Roman roads in Britain. And the ruts were that width because Roman war chariots were built to fit two horses, side by side.
 
-The wagons had that wheel spacing because of the ruts worn into the old Roman roads of Britain. Deviate from the ruts and your wheels break. And the ruts were that width because Roman war chariots were built to fit two horses, side by side.
+Punchline: the most advanced vehicle ever flown was sized by two horses' backsides. Nobody chose the horse. Everybody inherited it.
 
-Two thousand years later, the most advanced vehicle ever flown was exactly as wide as two horses' backsides. Nobody chose the horse. Everybody inherited it.
+It's a great story. It's also folklore. The *Defense Standardization Program Journal* — published by people whose actual job is standards — has debunked the chariot-to-railroad link. The real history is messier and far less quotable than a straight line from Rome to Cape Canaveral.
 
-Historians argue about some of the middle links. Fine. The point survives the fact-check, because I have watched the same thing happen in software for fifteen years.
+So why tell it at all? Because the history is wrong and the pattern is right. I have watched the real version of it happen in software for fifteen years.
 
 Here's my definition, refined over a decade and a half of reading other people's code:
 
 > Technical debt is a series of historical decisions — often logical at the time — that continue to dictate what you can and cannot build today.
 
-Not bad decisions. That's the part people miss. The rut in the road wasn't a mistake; it was the right width for the chariot. The debt comes later, when the chariot is long gone and the road is still there, quietly telling every wagon, tram, train, and spacecraft what shape it's allowed to be.
+Not bad decisions. That's the part people miss. Even in the story, the rut in the road wasn't a mistake; it was the right width for the chariot. The debt comes later, when the chariot is long gone and the road is still there, quietly telling every wagon, tram, train, and spacecraft what shape it's allowed to be.
 
 I can show you the ruts in any system old enough to have them.
 
